@@ -1,0 +1,44 @@
+{
+  "projectDir": "/Users/dongsub/Documents/Potential/projects/hire-agent/agent-house-bot/generated/fresh-fades-app-78983a29",
+  "orderId": "b5207604-595d-4789-9916-5da51e7220f0",
+  "input": {
+    "app_name": "fresh-fades-app",
+    "features": [
+      "booking",
+      "walk-in-queue",
+      "client-crm",
+      "sms-reminders",
+      "loyalty",
+      "analytics-basic",
+      "payments"
+    ],
+    "business_info": {
+      "name": "Fresh Fades",
+      "address": "Memphis, TN",
+      "barber_count": 3,
+      "booking_system": "Booksy"
+    },
+    "message": "Building out your project spec now — give me a minute.",
+    "stop_after": "prd"
+  },
+  "completedPhases": [
+    "init",
+    "prd",
+    "design",
+    "database",
+    "backend",
+    "frontend",
+    "integrate"
+  ],
+  "phaseResults": [
+    "Setting up your project: Scaffolded 9 files",
+    "Generating your requirements document: Generated PRD: fresh-fades-app_PRD_260310.md (11520 chars). Sent to client for review.",
+    "Designing your pages: Generated 2 HTML designs: User App, Admin Dashboard",
+    "Setting up your data storage: Generated 11 database files (entities + migration)",
+    "Building the backend: Generated 8 backend files (controllers, services, DTOs)",
+    "Building the user interface: Generated 11 frontend files (pages, components, hooks)",
+    "Wiring frontend to backend APIs: Integration included in frontend build"
+  ],
+  "createdAt": "2026-03-10T02:59:53.254Z",
+  "updatedAt": "2026-03-10T03:07:30.639Z"
+}

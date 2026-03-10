@@ -1,0 +1,22 @@
+{
+  "projectId": "82915233",
+  "appName": "fresh-fades-app",
+  "businessName": "Fresh Fades",
+  "features": [
+    "booking",
+    "walk-in-queue",
+    "client-crm",
+    "sms-reminders",
+    "loyalty",
+    "analytics-basic",
+    "payments"
+  ],
+  "businessInfo": {
+    "name": "Fresh Fades",
+    "address": "Memphis, TN",
+    "barber_count": 3,
+    "booking_system": "Booksy"
+  },
+  "generatedDir": "/Users/dongsub/Documents/Potential/projects/hire-agent/agent-house-bot/generated/fresh-fades-app-78983a29",
+  "createdAt": "2026-03-10T03:00:16.512Z"
+}

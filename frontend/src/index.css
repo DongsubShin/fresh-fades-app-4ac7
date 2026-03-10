@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #ED1C24;
+  --primary-foreground: #ffffff;
+}
+
+@theme {
+  --color-brand-primary: var(--primary);
+}
+
+body {
+  @apply bg-zinc-50 text-zinc-950 antialiased;
+}
